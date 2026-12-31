@@ -14,7 +14,7 @@ The booklet itself is not included here; only my code and what I learn along the
 |   1 | 2026-12-27 | Nada de “Hola, Mundo”              | ✅ Done |
 |   2 | 2026-12-28 | Numeritos, numeritos               | ✅ Done |
 |   3 | 2026-12-29 | Máximos y mínimos, pares e impares | ✅ Done |
-|   4 | 2026-12-30 | Listas y listillos                 | ⏳      |
+|   4 | 2026-12-30 | Listas y listillos                 | ✅ Done |
 |   5 | 2026-12-31 | Porciones                          | ⏳      |
 |   6 | 2027-01-01 | Un poco de geometría               | ⏳      |
 |   7 | 2027-01-02 | Convirtiendo cosas                 | ⏳      |
