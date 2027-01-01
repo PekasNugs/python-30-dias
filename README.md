@@ -16,7 +16,7 @@ The booklet itself is not included here; only my code and what I learn along the
 |   3 | 2026-12-29 | Máximos y mínimos, pares e impares | ✅ Done |
 |   4 | 2026-12-30 | Listas y listillos                 | ✅ Done |
 |   5 | 2026-12-31 | Porciones                          | ✅ Done |
-|   6 | 2027-01-01 | Un poco de geometría               | ⏳      |
+|   6 | 2027-01-01 | Un poco de geometría               | ✅ Done |
 |   7 | 2027-01-02 | Convirtiendo cosas                 | ⏳      |
 |   8 | 2027-01-03 | Devolviendo el cambio              | ⏳      |
 |   9 | 2027-01-04 | Matematicando                      | ⏳      |
